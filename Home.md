@@ -1,1 +1,1 @@
-Hola Gente Shula como tan?
+escriban algo ustedes en la opcion de editar que esta a la par y nos dicen para ver si funciona con ustedes tambien plox
